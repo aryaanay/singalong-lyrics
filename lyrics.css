@@ -1,0 +1,25 @@
+.singalong-lyrics-toggle {
+  border: 1px solid #777;
+  border-radius: 999px;
+  padding: 7px 13px;
+  margin: 8px 0;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.singalong-lyrics-toggle:hover {
+  background: rgba(128, 128, 128, 0.2);
+}
+.singalong-lyrics-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  .singalong-lyrics-toggle {
+    min-height: 44px;
+    max-width: 100%;
+  }
+}

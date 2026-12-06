@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Singalong Lyrics",
+  "version": "0.2.0",
+  "description": "Read Hindi and Korean lyrics in Latin letters inside YouTube Music.",
+  "content_scripts": [{
+    "matches": ["https://music.youtube.com/*"],
+    "js": ["romanize.js", "lyrics.js"],
+    "css": ["lyrics.css"]
+  }]
+}

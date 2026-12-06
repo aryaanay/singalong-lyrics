@@ -1,37 +1,46 @@
 # Singalong Lyrics
 
-Sing along to Hindi and Korean songs in YouTube Music. Open the web player's
-Lyrics tab to see the same words written in Latin letters. For example,
-“मुझे प्यार है” becomes “mujhe pyaar hai.”
+Sing along to Hindi and Korean songs on YouTube Music, even if you can't read
+Devanagari or Hangul. Open the player's **Lyrics** tab and read the original
+words in Latin letters.
 
-## Android (Firefox)
+| Original lyrics | Singalong Lyrics |
+| --- | --- |
+| मुझे प्यार है | mujhe pyaar hai |
+| 사랑해 | saranghae |
 
-1. Add [Violentmonkey for Firefox Android](https://addons.mozilla.org/en-US/android/addon/violentmonkey/).
-2. Open the raw contents of [the mobile userscript](mobile/singalong-lyrics.user.js)
-   in Firefox to bring up Violentmonkey's install prompt. If Firefox downloads
-   it instead, copy the script into a new script in the Violentmonkey dashboard
-   and save it.
-3. Open [YouTube Music](https://music.youtube.com/) in Firefox. If the mobile
-   site offers to open the app or has no Lyrics tab, enable **Desktop site**
-   in Firefox's menu and reload.
-4. Play a song and open **Lyrics**. **Show original lyrics** switches scripts.
+Use **Show original lyrics** to switch back anytime. Conversion happens on your
+device using lyrics already displayed by YouTube Music.
 
-This runs on the website. The native YouTube Music app and Chrome on Android
-are outside this version's scope. Live playback on a physical Android device
-has yet to be verified.
+## Install on desktop Chrome
 
-## Desktop (Chrome)
+1. [Download the repository ZIP](../../archive/refs/heads/main.zip) and unzip it.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Click **Load unpacked** and select the folder containing `manifest.json`.
+4. Refresh [YouTube Music](https://music.youtube.com/), play a song, and open **Lyrics**.
 
-Open `chrome://extensions`, enable **Developer mode**, and click
-**Load unpacked**. Select the project folder containing `manifest.json`,
-reload YouTube Music, then play a song and open **Lyrics**.
+## Install on Firefox for Android
 
-## How it works
+1. Install [Violentmonkey for Firefox Android](https://addons.mozilla.org/en-US/android/addon/violentmonkey/).
+2. Open the [raw userscript](../../raw/refs/heads/main/mobile/singalong-lyrics.user.js)
+   to bring up its install prompt. If Firefox downloads it instead, paste its
+   contents into a new script in the Violentmonkey dashboard and save it.
+3. Open [YouTube Music](https://music.youtube.com/) in Firefox. If the site
+   prompts you to open the native app or hides the Lyrics tab, enable **Desktop
+   site** in Firefox and reload.
+4. Play a song and open **Lyrics**.
 
-Conversion runs locally on the lyrics already displayed by YouTube Music.
-It uses no external lyrics service. Pronunciation is approximate and songs
-need lyrics available in the player. The script targets YouTube Music's lyric
-markup, which can change.
+## What to expect
 
-After editing the shared extension files, regenerate the mobile script with
-`node scripts/build-mobile.mjs`.
+This version covers Hindi and Korean and uses approximate pronunciation. It
+requires a song with lyrics available in the web player. Changes to YouTube
+Music's page structure may affect the display. The Spotify and native YouTube
+Music apps are outside this release's scope.
+
+Hindi and Korean conversion and the mobile bundle build were checked before
+publication. Live YouTube Music playback on desktop and Android remains unverified.
+
+## Development
+
+After editing the shared extension files, regenerate the Android userscript
+with `node scripts/build-mobile.mjs`.

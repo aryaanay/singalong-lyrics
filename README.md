@@ -14,7 +14,7 @@ device using lyrics already displayed by YouTube Music.
 
 ## Install on desktop Chrome
 
-1. [Download the repository ZIP](../../archive/refs/heads/main.zip) and unzip it.
+1. [Download the repository ZIP](https://github.com/aryaanay/singalong-lyrics/archive/refs/heads/main.zip) and unzip it.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and select the folder containing `manifest.json`.
 4. Refresh [YouTube Music](https://music.youtube.com/), play a song, and open **Lyrics**.
@@ -22,7 +22,7 @@ device using lyrics already displayed by YouTube Music.
 ## Install on Firefox for Android
 
 1. Install [Violentmonkey for Firefox Android](https://addons.mozilla.org/en-US/android/addon/violentmonkey/).
-2. Open the [raw userscript](../../raw/refs/heads/main/mobile/singalong-lyrics.user.js)
+2. Open the [raw userscript](https://raw.githubusercontent.com/aryaanay/singalong-lyrics/main/mobile/singalong-lyrics.user.js)
    to bring up its install prompt. If Firefox downloads it instead, paste its
    contents into a new script in the Violentmonkey dashboard and save it.
 3. Open [YouTube Music](https://music.youtube.com/) in Firefox. If the site
